@@ -26,6 +26,77 @@ export interface NewsletterIssue {
 
 export const newsletters: NewsletterIssue[] = [
   {
+    slug: "december-2026",
+    month: "December 2026",
+    publishedLabel: "Monthly Leadership Letter · December 2026",
+    title: "What Will Outlast Your Effort?",
+    description:
+      "A practical multiplication practice for Christian leaders who want to develop people and build fruit that lasts, drawn from Stop Leading Alone.",
+    subject: "What Will Outlast Your Effort?",
+    preheader:
+      "A four-step multiplication practice for developing people and building fruit that lasts.",
+    theme: "Legacy is formed now, through the people, patterns, and responsibilities your leadership strengthens.",
+    letter: [
+      "December often invites leaders to measure the year by what was finished, fixed, gained, or grown. Those measures matter. They do not tell the whole story.",
+      "Stop Leading Alone widens the question. Leadership is also measured by what is being formed in other people: greater wisdom, courage, ownership, integrity, and capacity to carry responsibility faithfully.",
+      "Legacy is not reserved for the final chapter of your work. It is taking shape in the way you coach, delegate, tell the truth, share knowledge, and make room for others to grow.",
+    ],
+    reflectionQuestion: "What will outlast my effort because I led here?",
+    quote: "Legacy is not something formed only at the end of leadership. It is being formed now.",
+    signsTitle: "Three signs your leadership may be building dependence instead of multiplication",
+    signs: [
+      {
+        title: "Important knowledge stays with you.",
+        text: "People need your memory, judgment, or permission to move work forward because the thinking behind key decisions has not been shared.",
+      },
+      {
+        title: "Delegation transfers tasks without developing judgment.",
+        text: "Work leaves your desk, while the other person receives little context, coaching, or room to make a meaningful decision.",
+      },
+      {
+        title: "Development keeps waiting for a calmer season.",
+        text: "Mentoring and succession matter to you, yet immediate demands continue taking every available margin.",
+      },
+    ],
+    signsClosing: "These signs are not a reason for guilt. They are an invitation to widen success from what you can accomplish today to what others can carry faithfully tomorrow.",
+    frameworkTitle: "Four movements from personal capacity to lasting fruit",
+    frameworkIntro: "Multiplication begins when developing others becomes part of the work itself.",
+    shifts: [
+      { from: "being indispensable", to: "developing capable people" },
+      { from: "transferring tasks", to: "coaching sound judgment" },
+      { from: "holding knowledge", to: "building shared wisdom" },
+      { from: "short-term output", to: "fruit that continues beyond you" },
+    ],
+    practiceTitle: "Make one multiplication investment",
+    practiceIntro: "Choose one person whose growth matters to the future of your team, organization, family, or ministry.",
+    practice: [
+      {
+        title: "Notice potential.",
+        text: "What strength, maturity, or emerging capacity do you see in this person?",
+      },
+      {
+        title: "Share the why.",
+        text: "Explain the values and judgment behind one responsibility, not only the steps.",
+      },
+      {
+        title: "Give meaningful ownership.",
+        text: "What can this person decide, lead, or improve with clear boundaries and your support?",
+      },
+      {
+        title: "Set a follow-up.",
+        text: "Schedule time to reflect on what they learned, where they need coaching, and what they can carry next.",
+      },
+    ],
+    resource: {
+      title: "The Calling Reflection Guide",
+      text: "Use this guide to reconnect your work with God’s assignment and name the fruit you hope your leadership produces in people, culture, and legacy.",
+      href: "/stop-leading-alone-free-resources/#the-calling-reflection-guide",
+      label: "Open the Calling Reflection Guide",
+    },
+    continueTitle: "Build people and practices that can carry faithful leadership forward.",
+    continueText: "Explore Stop Leading Alone and other books by John and Jim, or learn how Purpose Driven Consulting and Kingdom Factor help Christian leaders grow through executive coaching, consulting, and peer advisory community.",
+  },
+  {
     slug: "november-2026",
     month: "November 2026",
     publishedLabel: "Monthly Leadership Letter · November 2026",
